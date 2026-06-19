@@ -1,3 +1,8 @@
 # login logic
 def login(name,password):
-    return "login successful"
+    if name=="rutu"and password=="admin":
+        return "login successful"
+    else:
+        return "Invalid credentials"
+    
+print(login("rutu","admin"))
